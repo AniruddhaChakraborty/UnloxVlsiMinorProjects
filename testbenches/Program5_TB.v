@@ -20,11 +20,11 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module Program4_TB();
+module Program5_TB();
 reg a,b;
 wire out;
 integer i;
-Program4 inst(.out(out),.a(a),.b(b));
+Program5 inst(.out(out),.a(a),.b(b));
 initial 
 begin
 for(i=0;i<4;i=i+1)
