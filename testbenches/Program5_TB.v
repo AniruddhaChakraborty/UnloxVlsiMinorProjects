@@ -3,9 +3,9 @@
 // Company: 
 // Engineer: 
 // 
-// Create Date: 24.12.2026 11:43:29
+// Create Date: 24.12.2026 12:01:42
 // Design Name: 
-// Module Name: Program4
+// Module Name: Program4_TB
 // Project Name: 
 // Target Devices: 
 // Tool Versions: 
@@ -20,14 +20,18 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module Program4(
-output out,input a,input b
-    );
-    wire o;
-    assign out = o;
-    assign o = a|b;
-    initial
-    begin
-   $display("a= %0d | b=%0d | out= %0d", a, b, out);
-   end
+module Program5_TB();
+reg a,b;
+wire out;
+integer i;
+Program5 inst(.out(out),.a(a),.b(b));
+initial 
+begin
+for(i=0;i<4;i=i+1)
+begin
+{a,b}=i;
+#10
+$display("a:%b | b:%b | out:%b",a,b,out);
+end
+end
 endmodule
