@@ -5,7 +5,7 @@
 // 
 // Create Date: 24.12.2026 14:26:46
 // Design Name: 
-// Module Name: Program5
+// Module Name: Program4
 // Project Name: 
 // Target Devices: 
 // Tool Versions: 
@@ -20,7 +20,7 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module Program5();
+module Program4();
 reg a,b;
 wire out;
 integer i;
