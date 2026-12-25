@@ -5,7 +5,7 @@
 // 
 // Create Date: 24.12.2026 12:01:42
 // Design Name: 
-// Module Name: Program4_TB
+// Module Name: Program6_TB
 // Project Name: 
 // Target Devices: 
 // Tool Versions: 
@@ -20,18 +20,24 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module Program5_TB();
+module Program6_TB();
 reg a,b;
 wire out;
 integer i;
-Program5 inst(.out(out),.a(a),.b(b));
+Program6 inst(.out(out),.a(a),.b(b),.c(c));
 initial 
 begin
-for(i=0;i<4;i=i+1)
+for(i=0;i<8;i=i+1)
 begin
-{a,b}=i;
+{a,b,c}=i;
 #10
-$display("a:%b | b:%b | out:%b",a,b,out);
+$display("a:%b | b:%b | c:%b | out:%b",a,b,c,out);
 end
+end
+initial
+begin
+	$dumpfile("dump.vcd");
+	$dumpvars(1);
+	#100 $finish;
 end
 endmodule
