@@ -21,7 +21,7 @@
 
 
 module Program6_TB();
-reg a,b;
+reg a,b,c;
 wire out;
 integer i;
 Program6 inst(.out(out),.a(a),.b(b),.c(c));
