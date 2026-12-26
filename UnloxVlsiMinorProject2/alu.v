@@ -4,16 +4,16 @@ zero = 1'b0;
 always(*)
 begin
 case (opcode)
-3'b 000: result=A+B;
+3'b000: result=A+B;
 						carry=(A+B)>15?1:0;
-3'b 001: result=A-B;
+3'b001: result=A-B;
 						carry=(A-B)<0?1:0;
-3'b 010: result=A&B;
-3'b 011: result=A|B;
-3'b 100: result=A^B;
-3'b 101: result=~A;
-3'b 110: result=<<A;
-3'b 111: result=>>A; 
+3'b010: result=A&B;
+3'b011: result=A|B;
+3'b100: result=A^B;
+3'b101: result=~A;
+3'b110: result=<<A;
+3'b111: result=>>A; 
 end
 if(result==4'b0000)
 begin
