@@ -1,4 +1,4 @@
-Truth-table of ABC+CA
+Truth-table of ABC+CA (same as AC)
 
 a:0 | b:0 | c:0 | out:0
 a:0 | b:0 | c:1 | out:0
