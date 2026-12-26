@@ -1,5 +1,5 @@
 `timescale 1ns / 1ps
-module alu(output result[3:0], output carry, output zero, input A[3:0], input B[3:0], input opcode[2:0]);
+module alu(output[3:0] result, output carry, output zero, input[3:0] A, input[3:0] B, input[2:0] opcode);
 always@(*)
 begin
 zero = 1'b0;
