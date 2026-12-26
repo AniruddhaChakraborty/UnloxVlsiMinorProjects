@@ -1,3 +1,4 @@
+`timescale 1ns / 1ps
 module alu(output result[3:0], carry, zero, input A[3:0], B[3:0], opcode[2:0]);
 zero = 1'b0;
 always(*)
