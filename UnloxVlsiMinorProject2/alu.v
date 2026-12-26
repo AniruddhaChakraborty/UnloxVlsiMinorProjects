@@ -12,9 +12,10 @@ case (opcode)
 3'b101: result=~A;
 3'b110: result=A<<1;
 3'b111: result=A>>1; 
+endcase
 end
 if(result==4'b0000)
 begin
 zero=1'b1;
 end
-end module
+endmodule
