@@ -3,7 +3,7 @@
 module alu_TB();
 reg[3:0] A,B;
 reg[2:0] opcode;
-wire result[3:0], carry,zero;
+wire[3:0] result, carry,zero;
 integer i;
 alu inst(.result(result),.carry(carry),.zero(zero),.A(A),.B(B),.opcode(opcode));
 initial 
