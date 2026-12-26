@@ -14,7 +14,7 @@ for(i=0;i<8;i=i+1)
 begin
 opcode=i;
 #10
-$monitor("A:%0d | B:%0d | opcode:%0d | result:%0d | carry:%b | zero:%b",A,B,opcode,result,carry,zero);
+$display("A:%0d | B:%0d | opcode:%0d | result:%0d | carry:%b | zero:%b",A,B,opcode,result,carry,zero);
 end
 end
 initial
