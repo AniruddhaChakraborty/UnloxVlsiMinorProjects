@@ -6,7 +6,7 @@ begin
 carry = 1'b0;
 zero = 1'b0;
 case (opcode)
-3'b000: begin sum={0,A}+{0,B}; result=sum[3:0]; carry=sum[4]; end
+3'b000: begin sum={1'b0,A}+{1'b0,B}; result=sum[3:0]; carry=sum[4]; end
 3'b001: begin result=A-B; carry=A<B?1:0; end
 3'b010: result=A&B;
 3'b011: result=A|B;
