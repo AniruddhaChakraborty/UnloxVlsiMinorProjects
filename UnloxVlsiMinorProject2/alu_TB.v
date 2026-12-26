@@ -9,7 +9,7 @@ alu inst(.result(result),.carry(carry),.zero(zero),.A(A),.B(B),.opcode(opcode));
 initial 
 begin
 A=4'b1010;
-B=4'b1100
+B=4'b1100;
 for(i=0;i<8;i=i+1)
 begin
 opcode=i;
