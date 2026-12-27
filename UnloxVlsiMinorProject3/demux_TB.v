@@ -4,9 +4,9 @@ reg en;
 reg din;
 wire[7:0] y;
 integer i,j;
-demux_behav(.y(y),.din(din),.en(en),.sel(sel));
+demux_behav inst(.y(y),.din(din),.en(en),.sel(sel));
 initial
-en=1;
+en=1'b1;
 begin
 sel=i;
 for(i=0;i<8;i=i+1)
