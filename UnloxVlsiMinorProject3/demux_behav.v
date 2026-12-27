@@ -1,6 +1,5 @@
 module demux_behav(output reg[7:0] y, input din, input en, input[2:0] sel);
 always@(*)
-initial
 begin
 y=7'b0000000;
 if(en==1)
