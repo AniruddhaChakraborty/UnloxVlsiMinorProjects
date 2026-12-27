@@ -6,11 +6,11 @@ wire[7:0] y;
 integer i,j;
 demux_behav inst(.y(y),.din(din),.en(en),.sel(sel));
 initial
-en=1'b1;
 begin
-sel=i;
+en=1'b1;
 for(i=0;i<8;i=i+1)
 begin
+sel=i;
 for(j=0;j<2;j++)
 begin
 din=j;
