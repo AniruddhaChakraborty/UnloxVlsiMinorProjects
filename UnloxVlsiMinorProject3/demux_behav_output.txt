@@ -1,0 +1,8 @@
+sel=0: din=0 → y=0; din=1 → y=1
+sel=1: din=0 → y=0; din=1 → y=2
+sel=2: din=0 → y=0; din=1 → y=4
+sel=3: din=0 → y=0; din=1 → y=8
+sel=4: din=0 → y=0; din=1 → y=16
+sel=5: din=0 → y=0; din=1 → y=32
+sel=6: din=0 → y=0; din=1 → y=64
+sel=7: din=0 → y=0; din=1 → y=128
