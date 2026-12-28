@@ -1,0 +1,21 @@
+Minor Project
+Project Title 2 : 1-to-8 Demultiplexer (DEMUX)
+Problem Statement
+Design and simulate a 1-to-8 demultiplexer with an active-high enable in 
+Verilog. Write it in two styles and verify that both give the same outputs.
+Specifications
+When en = 1, the data input din is routed to the output y[sel] and all other outputs 
+are 0. When en = 0, all outputs are 0.
+Style 1: dataflow modelling (assign statements).
+Style 2: behavioural modelling (case statement).
+Optional: build it structurally from two 1-to-4 demuxes and one 1-to-2 demux.
+Inputs / Outputs
+Inputs: din, en, sel[2:0]
+Outputs: y[7:0]
+Deliverables
+1. Verilog design modules (dataflow and behavioural)
+2. Testbench applying all 8 select values with din = 0 and 1, using $display / 
+$monitor
+3. Simulation waveform / console output
+4. Truth table and short report
+Difficulty: Medium
