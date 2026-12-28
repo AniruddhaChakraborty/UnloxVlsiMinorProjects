@@ -6,6 +6,7 @@ reg din;
 wire[7:0] y;
 integer i,j;
 demux_behav inst(.y(y),.din(din),.en(en),.sel(sel));
+#demux_dataflow inst(.y(y),.din(din),.en(en),.sel(sel));
 initial
 begin
 en=1'b1;
@@ -15,7 +16,7 @@ sel=i;
 for(j=0;j<2;j++)
 begin
 din=j;
-#1
+#10
 $display("en:%b | din:%b | sel:%0d | y:%0d",en,din,sel,y);
 end
 end

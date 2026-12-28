@@ -1,0 +1,17 @@
+# run 1000ns
+en:1 | din:0 | sel:0 | y:0
+en:1 | din:1 | sel:0 | y:1
+en:1 | din:0 | sel:1 | y:0
+en:1 | din:1 | sel:1 | y:2
+en:1 | din:0 | sel:2 | y:0
+en:1 | din:1 | sel:2 | y:4
+en:1 | din:0 | sel:3 | y:0
+en:1 | din:1 | sel:3 | y:8
+en:1 | din:0 | sel:4 | y:0
+en:1 | din:1 | sel:4 | y:16
+en:1 | din:0 | sel:5 | y:0
+en:1 | din:1 | sel:5 | y:32
+en:1 | din:0 | sel:6 | y:0
+en:1 | din:1 | sel:6 | y:64
+en:1 | din:0 | sel:7 | y:0
+en:1 | din:1 | sel:7 | y:128
