@@ -1,7 +1,7 @@
 module Decoder5to32(
 input reg[4:0] in,
 input reg en,
-output wire[31:0] out
+output reg[31:0] out
 );
 
 always@(*)
