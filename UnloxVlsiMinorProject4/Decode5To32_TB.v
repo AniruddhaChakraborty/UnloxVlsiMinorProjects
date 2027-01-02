@@ -9,7 +9,8 @@ begin
 en=1;
 for(i=0;i<32;i=i+1)
 begin
-reg=i;
+in=i;
+#10
 $display("in=%b | out=%b", in, out);
 end
 end
