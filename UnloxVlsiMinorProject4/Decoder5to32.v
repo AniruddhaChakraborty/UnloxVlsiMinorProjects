@@ -5,8 +5,8 @@ output reg[31:0] out
 );
 
 always@(*)
-out=32'b00000000000000000000000000000000;
 begin
+out=32'b00000000000000000000000000000000;
 if(en)
 begin
 	case(in)
