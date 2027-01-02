@@ -3,7 +3,7 @@ reg[4:0] in;
 reg en;
 wire[31:0] out;
 integer i;
-Decode5to32 dut(in,en,out);
+Decoder5to32 dut(in,en,out);
 initial
 begin
 en=1;
